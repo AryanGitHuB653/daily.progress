@@ -1,0 +1,57 @@
+#include <iostream>
+using namespace std;
+
+int getFactorial(int num) {
+    if (num == 0) return 1;
+    return num * getFactorial(num - 1);
+}
+
+int main() {
+    int val = 5;
+    cout << "Factorial of " << val << " is " << getFactorial(val) << endl;
+    return 0;
+}
+
+
+
+
+
+// code 2
+
+#include <iostream>
+using namespace std;
+
+int fib(int n) {
+    if (n == 0) return 0;
+    if (n == 1) return 1;
+    return fib(n - 1) + fib(n - 2);
+}
+
+int main() {
+    int spot = 6;
+    cout << "Fibonacci at position " << spot << " is " << fib(spot) << endl;
+    return 0;
+}
+
+
+//code 3
+
+
+#include <iostream>
+using namespace std;
+
+int sumUpTo(int till) {
+    if (till == 0) {
+    return 0;
+    }
+    return till + sumUp(till - 1);
+}
+
+int main() {
+    int top = 5;
+
+    
+    cout << "Sum from 1 to " << top << " is " << sumUp(top) << endl;
+    return 0;
+}
+  
